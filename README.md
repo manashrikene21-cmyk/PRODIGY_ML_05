@@ -24,3 +24,7 @@ Achieved approximately 90–97% accuracy using MobileNetV2.
 - Real-time webcam detection
 - Mobile app deployment
 - Diet recommendation system
+
+## output
+<img width="801" height="687" alt="Screenshot 2026-05-08 145301" src="https://github.com/user-attachments/assets/7981df85-459c-4993-81cd-542f1f0342b1" />
+
